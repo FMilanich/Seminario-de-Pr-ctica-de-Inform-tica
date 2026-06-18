@@ -1,0 +1,10 @@
+src/conexion/ConexionBD.class
+src/dao/ClienteDAO.class
+src/dao/MovimientoDAO.class
+src/dao/ProductoDAO.class
+src/dao/ProveedorDAO.class
+src/Main.class
+src/modelo/Cliente.class
+src/modelo/Producto.class
+src/modelo/Persona.class
+src/modelo/Proveedor.class
